@@ -2,7 +2,7 @@
 
 **R&D Engineer · RF / THz Electromagnetics · Open-Source IC Design · Hardware & Practical Tools**
 
-這裡整理了我目前的公開專案與線上互動網頁，依照**「射頻／太赫茲電磁與晶片設計」**、**「個人網站與日本遊記」**、**「硬體儀控與實用工具」**分類，方便直接瀏覽與點擊開啟網頁。
+這裡整理了我目前的公開專案與線上互動網頁，依照「射頻／太赫茲電磁與晶片設計」、「個人網站與日本遊記」、「硬體儀控與實用工具」分類，方便直接瀏覽與點擊開啟網頁。
 
 ---
 
@@ -12,10 +12,10 @@
 
 | 主題分類 | 線上網頁入口 | 內容亮點 |
 | :--- | :--- | :--- |
-| 🏠 **個人主站** | [![湖中月影](https://img.shields.io/badge/Personal_Site-%E6%B9%96%E4%B8%AD%E6%9C%88%E5%BD%B1-2563eb?style=for-the-badge)](https://b95901149.github.io/chihhanlin/)<br>**[👉 進入「湖中月影」個人網站 ↗](https://b95901149.github.io/chihhanlin/)** | 隨筆雜文、LaTeX 教學、Hi-Fi / R2R DAC 實作、單車與旅遊紀錄 |
-| 🗾 **日本遊記** | [![2026 東大柏校區交換遊記](https://img.shields.io/badge/2026_Japan_Trip-%E6%9D%B1%E5%A4%A7%E6%9F%8F%E6%A0%A1%E5%8D%80%E9%81%8A%E8%A8%98-0d9488?style=for-the-badge)](https://b95901149.github.io/2026JPkashiwanoha/)<br>**[👉 開啟 2026 日本交換研究旅遊紀錄 ↗](https://b95901149.github.io/2026JPkashiwanoha/)** | 2026 年 8–10 月東京大學柏校區紀錄：Garmin/Strava 運動數據、3D 騎乘軌跡、御朱印、清酒美食與花費統計 |
-| 🔬 **開源晶片** | [![GF180 開源晶片實戰](https://img.shields.io/badge/GF180_PDK-%E9%96%8B%E6%BA%90%E6%99%B6%E7%89%87%E5%AF%A6%E6%88%B0%E6%95%99%E6%9D%90-7c3aed?style=for-the-badge)](https://b95901149.github.io/GF180PDK-Practice/)<br>**[👉 瀏覽 GF180PDK 實戰課程網 ↗](https://b95901149.github.io/GF180PDK-Practice/)**（[English](https://b95901149.github.io/GF180PDK-Practice/?lang=en)） | 用開源 EDA（Xschem / ngspice / KLayout / Magic）走完 RF 晶片到 DRC/LVS clean GDS 的 8 份雙語圖文教材 |
-| 📡 **電磁模擬** | [![openEMS THz 互動報告](https://img.shields.io/badge/openEMS_THz-3D_%E4%BA%92%E5%8B%95%E6%A8%A1%E6%93%AC%E5%A0%B1%E5%91%8A-ea580c?style=for-the-badge)](https://b95901149.github.io/openEMS-THz-AI-Tuning/)<br>**[👉 開啟 openEMS 天線與 THz 3D 報告 ↗](https://b95901149.github.io/openEMS-THz-AI-Tuning/)** | openEMS CUDA GPU 加速 FDTD、雙階段參數最佳化與免安裝 3D 輻射場型／時變場互動動畫 |
+| 🏠 **個人主站** | **[👉 進入「湖中月影」個人網站 ↗](https://b95901149.github.io/chihhanlin/)** | 隨筆雜文、LaTeX 教學、Hi-Fi / R2R DAC 實作、單車與旅遊紀錄 |
+| 🗾 **日本遊記** | **[👉 開啟 2026 日本交換研究旅遊紀錄 ↗](https://b95901149.github.io/2026JPkashiwanoha/)** | 2026 年 8–10 月東京大學柏校區紀錄：Garmin/Strava 運動數據、3D 騎乘軌跡、御朱印、清酒美食與花費統計 |
+| 🔬 **開源晶片** | **[👉 瀏覽 GF180PDK 實戰課程網 ↗](https://b95901149.github.io/GF180PDK-Practice/)**（[English](https://b95901149.github.io/GF180PDK-Practice/?lang=en)） | 用開源 EDA（Xschem / ngspice / KLayout / Magic）走完 RF 晶片到 DRC/LVS clean GDS 的 8 份雙語圖文教材 |
+| 📡 **電磁模擬** | **[👉 開啟 openEMS 天線與 THz 3D 報告 ↗](https://b95901149.github.io/openEMS-THz-AI-Tuning/)** | openEMS CUDA GPU 加速 FDTD、雙階段參數最佳化與免安裝 3D 輻射場型／時變場互動動畫 |
 
 ---
 
